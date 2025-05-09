@@ -13,7 +13,7 @@ Welcome to the ACROBOT-A-hexapod-robot wiki!
 ![Screenshot 2025-03-05 121558](https://github.com/user-attachments/assets/66404c71-404d-4fee-9a20-8a4612f32d74)
 ![Screenshot 2025-03-05 065605](https://github.com/user-attachments/assets/87d12241-7d30-4da4-a62e-58dd6dbedd0f)
 ![Screenshot 2025-02-04 224350](https://github.com/user-attachments/assets/d83cbdf4-d7f8-4cb0-b794-3d5b5850945c)
-![Screenshot 2024-12-24 131902](https://github.com/user-attachments/assets/50113079-a870-4324-b8da-82995abe7482)
+
 ![Screenshot 2025-03-05 125941](https://github.com/user-attachments/assets/2da62c0a-8b37-4448-95c5-4fa93bb65bc6)
 ![Screenshot 2025-05-10 034135](https://github.com/user-attachments/assets/d972911e-af67-48e8-95e2-e0c2321b02ca)
 
